@@ -49,7 +49,7 @@ export const PROFILE = {
     github: 'https://github.com/kanithasri21',
     linkedin: 'https://www.linkedin.com/in/kanitha-sri-8435863b7',
   },
-  resumeFile: '/Kanitha_Sri_Resume.pdf',
+  resumeFile: '${import.meta.env.BASE_URL}Kanitha_Sri_Resume.pdf',
 };
 
 export const HERO_METRICS = [

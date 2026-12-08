@@ -17,12 +17,9 @@ export default function Resume() {
               Resume
             </h2>
             <p className="mt-3 text-slate-400">
-              Preview my resume directly below or download the PDF copy. Replace{' '}
-              <code className="text-teal-300 font-mono text-xs">
-                public/Kanitha_Sri_Resume.pdf
-              </code>{' '}
-              anytime with your latest resume file.
-            </p>
+              Preview my resume directly below or download the PDF copy.
+            </p> 
+            
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
