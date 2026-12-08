@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #080e1e;
+    color: #e2e8f0;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #080e1e;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #14b8a6;
+  }
+}
+
+@layer utilities {
+  .bg-grid-navy {
+    background-image:
+      linear-gradient(to right, rgba(45, 212, 191, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(45, 212, 191, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .card-surface {
+    @apply bg-[#0f172a]/80 backdrop-blur-md border border-slate-800/80 rounded-2xl transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:border-teal-400/40 hover:-translate-y-1 hover:shadow-[0_12px_36px_-12px_rgba(20,184,166,0.22)];
+  }
+}
